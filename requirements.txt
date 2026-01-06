@@ -1,0 +1,7 @@
+pytesseract 
+pillow 
+easyocr 
+paddleocr 
+requests 
+transformers 
+torch
